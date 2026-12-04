@@ -1,6 +1,5 @@
 import React from 'react';
 import { useTheme } from '../contexts/ThemeContext';
-import { FaLaptopCode } from 'react-icons/fa';
 
 const OpenSource: React.FC = () => {
   const { isDarkMode } = useTheme();
@@ -15,18 +14,17 @@ const OpenSource: React.FC = () => {
               Open Source Projects
             </h1>
             <p className={`text-xl ${isDarkMode ? 'text-gray-300' : 'text-stone-600'}`} style={{ fontFamily: 'Georgia, serif' }}>
-              Contributing to bioinformatics tools and sharing knowledge with the community.
+              Work I have made public.
             </p>
           </div>
 
-          {/* Coming Soon Section */}
-          <div className={`text-center py-20 px-8 ${isDarkMode ? 'bg-gray-800' : 'bg-stone-100'} rounded-3xl`}>
-            <FaLaptopCode className={`w-20 h-20 ${isDarkMode ? 'text-gray-400' : 'text-stone-700'} mx-auto mb-6`} />
-            <h2 className={`text-4xl mb-6 ${isDarkMode ? 'text-white' : 'text-stone-900'}`} style={{ fontFamily: 'Georgia, serif' }}>
-              Coming Soon
-            </h2>
-            <p className={`text-xl ${isDarkMode ? 'text-gray-300' : 'text-stone-600'} max-w-2xl mx-auto`} style={{ fontFamily: 'Georgia, serif' }}>
-              Open source contributions and projects will be showcased here soon. Check back to see bioinformatics tools, data science libraries, and collaborative work.
+          <div className={`py-10 px-8 ${isDarkMode ? 'bg-gray-800 text-gray-300' : 'bg-stone-100 text-stone-600'} rounded-3xl text-lg space-y-4`} style={{ fontFamily: 'Georgia, serif' }}>
+            <h2 className={`text-4xl ${isDarkMode ? 'text-white' : 'text-stone-900'}`}>Quantum</h2>
+            <p>An interactive book on quantum physics in 214 chapters, from the first wave to quantum computing and biology. Each chapter has a live simulation, a question to answer before reading on and a worked problem.</p>
+            <p>The text, simulations and code were written with Anthropic's Claude, then directed, checked and edited by me. It has not yet been reviewed by a professional physicist, so corrections are welcome.</p>
+            <p>
+              <a className="underline mr-6" href="https://quantum-book-phi.vercel.app" target="_blank" rel="noopener noreferrer">Read the book</a>
+              <a className="underline" href="https://github.com/JaiJC/quantum-book" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
             </p>
           </div>
         </div>

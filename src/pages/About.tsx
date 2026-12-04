@@ -9,7 +9,7 @@ const About: React.FC = () => {
   const skills = [
     {
       category: "Programming Languages",
-      items: ["Python", "Bash","R", "Java", "C/C++", "MATLAB", "JavaScript", "Bash/Shell", "SQL"]
+      items: ["Python", "Bash","R", "Java", "C/C++", "MATLAB", "JavaScript", "SQL"]
     },
     {
       category: "Machine Learning & AI",
@@ -49,7 +49,7 @@ const About: React.FC = () => {
             {/* Right - Bio */}
             <div className="flex flex-col justify-start pt-8">
               <h1 className={`text-6xl leading-tight mb-8 ${isDarkMode ? 'text-white' : 'text-stone-900'}`} style={{ fontFamily: 'Georgia, serif' }}>
-                Hi!, I'm Jai 
+                Hi, I'm Jai
               </h1>
 
               <div className={`space-y-6 ${isDarkMode ? 'text-gray-300' : 'text-stone-600'} text-lg`} style={{ fontFamily: 'Georgia, serif' }}>
@@ -65,7 +65,7 @@ const About: React.FC = () => {
                 <p className="leading-relaxed">
                   I have worked in fields focussing on developing AI-powered solutions for medical diagnostics, RNA therapeutics, 
                   cancer research, while my education has introduced me to design and innovate medical devices. I believe that with  
-                  these skills, Iwould be able to play a significant role in transforming patient care and accelerating scientific discovery.
+                  these skills, I would be able to play a significant role in transforming patient care and accelerating scientific discovery.
                 </p>
 
                 <p className="leading-relaxed">

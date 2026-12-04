@@ -45,9 +45,17 @@ const Layout: React.FC = () => {
                 JAI
               </Link>
               
-              <div className="flex gap-4 sm:gap-8 md:gap-16">
+              <div className="flex flex-wrap justify-center gap-3 sm:gap-8 md:gap-12">
                 <Link to="/projects" className={`font-serif text-base sm:text-lg md:text-xl transition-colors duration-300 ${isDarkMode ? 'text-white hover:text-red-500' : 'text-stone-800 hover:text-stone-900'} focus:outline-none`}>
                   Projects
+                </Link>
+
+                <Link to="/research-papers" className={`font-serif text-base sm:text-lg md:text-xl transition-colors duration-300 ${isDarkMode ? 'text-white hover:text-red-500' : 'text-stone-800 hover:text-stone-900'} focus:outline-none`}>
+                  Papers
+                </Link>
+
+                <Link to="/open-source" className={`font-serif text-base sm:text-lg md:text-xl transition-colors duration-300 ${isDarkMode ? 'text-white hover:text-red-500' : 'text-stone-800 hover:text-stone-900'} focus:outline-none`}>
+                  Open Source
                 </Link>
 
                 <Link to="/blog" className={`font-serif text-base sm:text-lg md:text-xl transition-colors duration-300 ${isDarkMode ? 'text-white hover:text-red-500' : 'text-stone-800 hover:text-stone-900'} focus:outline-none`}>

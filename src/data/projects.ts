@@ -14,9 +14,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: '15',
+    title: 'SMILES-Brain',
+    description: "Pipeline trained on 53,342 ChEMBL and PDSP molecules to predict binding affinity across 19 neurotransmitter receptors from SMILES, with uncertainty and out-of-domain flags. It beat a molecule-blind baseline but only matched a nearest-analogue lookup, and the exploratory brain map remains unvalidated (1 of 8 drugs survived correction).",
+    link: 'https://github.com/JaiJC/SMILES-Brain',
+    metrics: [
+      { label: 'Within-molecule rho', value: '0.52 vs 0.15 blind' },
+      { label: 'Nearest-analogue lookup', value: '0.49' }
+    ],
+    technologies: ['Python', 'Cheminformatics', 'Machine Learning', 'Neuroscience']
+  },
+  {
     id: '1',
     title: 'AI-for-Sarcopenia Detection',
-    description: 'Deep learning pipeline for automated L3 vertebrae segmentation and sarcopenia detection from clinical CT scans. Reduces radiologist diagnosis time from 30 minutes to 1.5 seconds per patient.',
+    description: "Team capstone with Vancouver General Hospital and UBC Radiology: L3 vertebra localization and muscle segmentation on clinical CT scans for sarcopenia screening. My part: I trained SAM2, annotated most of the CT slices and helped design the architecture. The metrics below are for the team's final pipeline.",
     link: 'https://github.com/SenpaiSepehr/AI-for-Sarcopenia',
     metrics: [
       { label: 'Dice Similarity Coefficient', value: '0.913 ± 0.03' },
@@ -29,12 +40,11 @@ export const projects: Project[] = [
   {
     id: '2',
     title: 'Endometriosis Detection AI',
-    description: 'AI-powered early detection pipeline implementing SonoSAM segmentation model for ultrasound tracking. Automated analysis of 120+ patient datasets from BC women\'s health records. Research co-authored into a paper accepted at BMVC 2026.',
+    description: "Research at UBC Radiology applying the SonoSAM segmentation model to ultrasound tracking for endometriosis, on data from 120+ patients.",
     link: 'https://github.com/JaiJC/endometriosis-ai',
     metrics: [
-      { label: 'Detection Time Reduction', value: '40%' },
-      { label: 'Dice Similarity Coefficient', value: '81.83%' },
-      { label: 'Published Paper', value: 'BMVC 2026' }
+      { label: "Detection Time", value: "35 to 21 min" },
+      { label: "Patients", value: "120+" }
     ],
     technologies: ['Python', 'SonoSAM', 'Machine Learning', 'Ultrasound Analysis'],
     imageUrl: '/images/project-icons/endometriosis.svg'
@@ -55,25 +65,25 @@ export const projects: Project[] = [
   {
     id: '4',
     title: 'Fall Detection System for Wearables',
-    description: 'Neural network-based fall detection system using IMU sensors, PPG, ECG, and FFT signal processing. Outperformed commercial devices including Apple Watch Series 9 and Homesafe Lifeline in graduate-level competition.',
+    description: "Three-class classifier (daily activity, near-fall, fall) built in MATLAB on 6-channel accelerometer and gyroscope data. Time-domain, Welch spectral, jerk and energy features from 1 s windows feed a 128-64-32 network with class-weighted focal loss and 5-fold grid search. It runs offline.",
     link: 'https://github.com/JaiJC/Fall-Near-Fall_Detection',
     metrics: [
-      { label: 'F1 Score', value: '87%' },
-      { label: 'Graduate Grand Challenge', value: 'Ranked #1' },
-      { label: 'Multi-sensor Fusion', value: 'Implemented' }
+      { label: "Classes", value: "3" },
+      { label: "Sensor Channels", value: "6" },
+      { label: "Window", value: "1 s" }
     ],
-    technologies: ['MATLAB', 'Neural Networks', 'Signal Processing', 'IMU Sensors', 'Sensor Fusion'],
+    technologies: ["MATLAB", "Neural Networks", "Signal Processing", "IMU Sensors"],
     imageUrl: '/images/project-icons/wearable.svg'
   },
   {
     id: '5',
     title: 'CAR-Macrophage Immunotherapy Research',
-    description: 'Theoretical research designing CAR constructs with anti-CD47 and anti-HER2 domains to enhance macrophage-mediated tumor phagocytosis. Developed RNA-LNP formulation for targeted delivery. Published in Canadian Undergraduate Research Journal 2025. Oral presentation at MURC 2025, UBC.',
+    description: "Theoretical design of CAR constructs with anti-CD47 and anti-HER2 domains to enhance macrophage-mediated tumor phagocytosis, with an RNA-LNP delivery concept. Poster at MURC 2025, UBC; abstract in the Canadian Undergraduate Research Journal.",
     link: 'https://cjur.ca/wp-content/uploads/2025/06/2025-06-08-MURCxCJUR-v2.pdf',
     metrics: [
-      { label: 'CAR Constructs', value: 'Multiple Designs' },
-      { label: 'Theoretical Framework', value: 'Published' },
-      { label: 'Oral Presentation', value: 'MURC 2025' }
+      { label: "Study Type", value: "Theoretical" },
+      { label: "Abstract", value: "CJUR 2025" },
+      { label: "Poster", value: "MURC 2025" }
     ],
     technologies: ['Immunotherapy', 'CAR Design', 'RNA-LNP', 'Cancer Research', 'Theoretical Models'],
     imageUrl: '/images/project-icons/immunotherapy.svg'
