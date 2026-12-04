@@ -34,7 +34,7 @@ jobs:
           npm ci || (rm -f package-lock.json && npm install)
       
       - name: Build React app
-        run: npm run build
+        run: npm run build && cp build/index.html build/404.html
       
       - name: Setup Pages
         uses: actions/configure-pages@v4
