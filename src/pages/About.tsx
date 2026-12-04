@@ -80,6 +80,13 @@ const About: React.FC = () => {
                   challenging problems that can create impact.
                 </p>
               </div>
+              <div className="mt-8">
+                <a href="/assets/Jai_Choraria_CV.pdf" target="_blank" rel="noopener noreferrer"
+                  className={`inline-block px-6 py-3 rounded-full ${isDarkMode ? 'bg-white text-gray-900' : 'bg-stone-900 text-stone-50'}`}
+                  style={{ fontFamily: 'Georgia, serif' }}>
+                  View CV
+                </a>
+              </div>
 
             </div>
           </div>
